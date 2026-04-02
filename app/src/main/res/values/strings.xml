@@ -1,0 +1,30 @@
+<resources>
+    <string name="share">Share</string>
+    <string name="share_via">Share via</string>
+
+    <string name="app_name">AndroidSample</string>
+
+    <!-- Input -->
+    <string name="dollars_hint">$ (US dollars)</string>
+
+    <!-- Buttons -->
+    <string name="convert_to_eur">Convert to € (EUR)</string>
+    <string name="convert_to_gbp">Convert to £ (GBP)</string>
+    <string name="reset">Reset</string>
+    <string name="next_screen">Next Screen</string>
+    <string name="back">Back</string>
+
+    <!-- Messages -->
+    <string name="no_value_string">Please enter a value</string>
+    <string name="no_value_received">No value received</string>
+
+    <!-- Titles -->
+    <string name="conversion_result">Conversion Result</string>
+
+    <string name="refresh_rates">Refresh rates</string>
+    <string name="rates_status">Rates not updated yet</string>
+    <string name="rates_updated">Rates updated</string>
+    <string name="network_error">Network error</string>
+    <string name="rates_updated_format">Rates updated: EUR=%1$.4f, GBP=%2$.4f</string>
+
+</resources>

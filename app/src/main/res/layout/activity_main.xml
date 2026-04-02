@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Input USD -->
+        <EditText
+            android:id="@+id/dollarText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginEnd="40dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="40dp"
+            android:hint="@string/dollars_hint"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:autofillHints="none"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Convert EUR -->
+        <Button
+            android:id="@+id/buttonEur"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/convert_to_eur"
+            app:layout_constraintTop_toBottomOf="@id/dollarText"
+            app:layout_constraintStart_toStartOf="@id/dollarText"
+            app:layout_constraintEnd_toEndOf="@id/dollarText" />
+
+        <!-- Convert GBP -->
+        <Button
+            android:id="@+id/buttonGbp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/convert_to_gbp"
+            app:layout_constraintTop_toBottomOf="@id/buttonEur"
+            app:layout_constraintStart_toStartOf="@id/dollarText"
+            app:layout_constraintEnd_toEndOf="@id/dollarText" />
+
+        <!-- Reset -->
+        <Button
+            android:id="@+id/buttonReset"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/reset"
+            app:layout_constraintTop_toBottomOf="@id/buttonGbp"
+            app:layout_constraintStart_toStartOf="@id/dollarText"
+            app:layout_constraintEnd_toEndOf="@id/dollarText" />
+
+        <!-- RESULT -->
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text=""
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/buttonReset"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Next Screen -->
+        <Button
+            android:id="@+id/buttonNext"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/next_screen"
+            app:layout_constraintTop_toBottomOf="@id/textView"
+            app:layout_constraintStart_toStartOf="@id/dollarText"
+            app:layout_constraintEnd_toEndOf="@id/dollarText" />
+
+        <!-- NEW: Refresh Rates -->
+        <Button
+            android:id="@+id/buttonRefreshRates"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/refresh_rates"
+            app:layout_constraintTop_toBottomOf="@id/buttonNext"
+            app:layout_constraintStart_toStartOf="@id/dollarText"
+            app:layout_constraintEnd_toEndOf="@id/dollarText" />
+
+        <!-- NEW: Rates Status -->
+        <TextView
+            android:id="@+id/ratesStatusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="24dp"
+            android:text="@string/rates_status"
+            app:layout_constraintTop_toBottomOf="@id/buttonRefreshRates"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>
